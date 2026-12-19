@@ -1,12 +1,41 @@
 ---
 
 import BaseLayout from '../layouts/BaseLayout.astro';
-
+import LearningByDoing from '../components/LearningByDoing.astro';
 
 ---
 
-<BaseLayout title="Accueil">
-	<h1>Mon grand titre test</h1>
-	<h2>Titre secondaire test</h2>
-	<p>paragraphe test</p>
+<BaseLayout title="Accueil" description="page d'accueil du site satirique sur le retardement climatique">
+	<LearningByDoing />
+	<h1>Les clés d'un sarcasme réussi</h1>
+
+	<p>Le sarcasme consiste à dire l'inverse de ce que l'on pense pour railler, critiquer ou souligner une absurdité, souvent avec une pointe mordante (sarcasme vient du grec <em>sarkazein</em> qui signifie morde, déchirer la chair).</p>
+	<p>Loin de nous l'idée de blesser ou d'humilier quelqu'un. La démarche demeure bienveillante et humble. Mais elle vise des situations absurdes qui peuvent, qui devraient, nous mettre tous et toutes mal à l'aise, moi y compris.</p>
+	<p>Par exemple, comment ce fait-il que nous voyions arriver les catastrophes écologiques et que nous n'agissons globalement pas ?</p>
+	<br>
+	<hr>
+	<br>
+	<p>Nous avons été aussi surpris de voir que les mécanismes qui alimentent le "retardement climatique" ressemblent beaucoup à ceux qui font perdurer le racisme, le sexisme, et toute la liste des peurs et des rejets de l'autre.</p>
+	
+	<h2>Financement participatif</h2>
+	<p>Nous construisons un grand programme pour l'émancipation citoyenne, qui prend son origine au coeur de la classe populaire. La société français étant ce qu'elle est, nous avons très peu de chance d'être subventionnée.</p>
+	<p>C'est donc avec une société à mission que j'ai créée que nous comptons financer notre aide à celles et ceux qui aimeraient bien améliorer la vie de tout le monde mais qui n'en ont pas les moyens financiers.</p>
+<p>Nous aurions grandement besoin de votre aide. Une campagne de financement participatif est lancée.</p>
+	<p><strong>Aidez-nous à démarrer :</strong></p>
+	<iframe height="300px" src="https://fr.ulule.com/ureic/widget.html"></iframe>
+	
 </BaseLayout>
+
+<style>
+	@layer page {
+		.learningbydoingagile {
+			background-color: var(--color-bg-surface);
+			padding: var(--space-sm);
+			margin: var(--space-lg) auto;
+			h2 {
+				font-size : 1rem;
+				margin: 0;
+			}
+		}
+	}
+</style>

@@ -27,4 +27,5 @@ export default defineConfig({
 			},
 		},
 	],
+	site: 'https://marasme-sarcasme-et-maracas.fr',
 });
